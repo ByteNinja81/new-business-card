@@ -1,0 +1,32 @@
+body  {
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Titillium Web", sans-serif;
+  color: white;
+  text-shadow: 0px 0px 1px black;
+}
+
+
+.card {
+  display: flex;
+  align-items: center;
+  width: 600px;
+  gap: 10px;
+  background-color: #aab3c2;
+  border-radius: 20px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-bottom: 5px solid #e8e3df;
+}
+
+.avatar-img {
+  padding: 50px;
+  border-radius: 50%;
+}
+
+
+
+
+
+
